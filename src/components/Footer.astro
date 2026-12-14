@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import { sedes } from '../data/sedes';
 
 interface Props {
   hideForm?: boolean;
@@ -117,14 +118,12 @@ const nav = [
       <div>
         <h2 class="text-sm font-semibold text-white">Horarios</h2>
         <dl class="mt-4 space-y-4 text-sm">
-          <div>
-            <dt class="font-medium text-white/85">Chorrillos</dt>
-            <dd class="mt-0.5 text-white/60">Lun · Mié · Vie · Sáb<br />6:30 – 8:30 a. m.</dd>
-          </div>
-          <div>
-            <dt class="font-medium text-white/85">Surco</dt>
-            <dd class="mt-0.5 text-white/60">Mar · Jue<br />6:00 – 8:00 p. m.</dd>
-          </div>
+          {sedes.map((sede) => (
+            <div>
+              <dt class="font-medium text-white/85">{sede.nombre}</dt>
+              <dd class="mt-0.5 text-white/60">{sede.dias}<br />{sede.hora}</dd>
+            </div>
+          ))}
         </dl>
       </div>
     </div>

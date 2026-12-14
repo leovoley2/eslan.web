@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import Icon from '../components/Icon.astro';
+import { sedes } from '../data/sedes';
+
+const [chorrillos, surco] = sedes;
 
 const locations = [
   {
@@ -10,7 +13,7 @@ const locations = [
     subtitle: 'Playa Agua Dulce',
     address: 'Playa Agua Dulce, Chorrillos',
     phone: '929 418 895',
-    schedule: 'Lun · Mié · Vie · Sáb, 6:30 – 8:30 a. m.',
+    schedule: `${chorrillos.dias}, ${chorrillos.hora}`,
     email: 'arenavoleibolclub@gmail.com',
     mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.7!2d-77.0227!3d-12.1764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b7e14f5e8a4d%3A0x0!2sPlaya+Agua+Dulce!5e0!3m2!1ses!2spe!4v1700000000000',
     mapDir: 'https://www.google.com/maps/dir/?api=1&destination=Playa+Agua+dulce+Chorrillos',
@@ -27,7 +30,7 @@ const locations = [
     subtitle: 'Jr. Progreso 576',
     address: 'Jr. Progreso 576, Surco',
     phone: '929 418 895',
-    schedule: 'Mar · Jue, 6:00 – 8:00 p. m.',
+    schedule: `${surco.dias}, ${surco.hora}`,
     email: 'arenavoleibolclub@gmail.com',
     mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.2!2d-76.9913!3d-12.1495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c77e0bea2a43%3A0x3fc94a78b6f0756b!2sJr.+Progreso+576+Surco!5e0!3m2!1ses!2spe!4v1700000000001',
     mapDir: 'https://www.google.com/maps/dir/?api=1&destination=Jr.+Progreso+576+Surco',
